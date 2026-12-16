@@ -49,6 +49,7 @@ nfa.
 
 <p align="center">
   <a href="https://x.com/glitchmancrypto"><img alt="X @glitchmancrypto" src="https://img.shields.io/badge/X-@glitchmancrypto-0B1F14?style=for-the-badge&logo=x&logoColor=E85D04&labelColor=070B09"></a>
+  <a href="https://discord.gg/azU8WAgug5"><img alt="Discord GlitchCrypto" src="https://img.shields.io/badge/Discord-GlitchCrypto-5865F2?style=for-the-badge&logo=discord&logoColor=white&labelColor=5865F2"></a>
 </p>
 
 Posts and calls live on [X @glitchmancrypto](https://x.com/glitchmancrypto).
